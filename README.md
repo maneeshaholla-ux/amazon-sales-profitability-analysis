@@ -91,4 +91,7 @@ Skills Demonstrated
 Author
 
 Maneesha Holla
+---
+Dashboard Preview
 
+![Dashboard Preview](dashboard-preview.png)
